@@ -1,0 +1,269 @@
+/* Proxima Nova font faces (add actual font files to /fonts if available) */
+@font-face {
+  font-family: 'Proxima Nova';
+  src: local('Proxima Nova Regular'), local('ProximaNova-Regular');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Proxima Nova';
+  src: local('Proxima Nova Bold'), local('ProximaNova-Bold');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Proxima Nova', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: #f5f8fa;
+}
+
+.hero {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  min-height: 500px;
+  color: #fff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.hero-img {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.45);
+  z-index: 2;
+}
+
+header {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 48px 0 48px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  width: 36px;
+  height: 36px;
+  background: #ffcb05;
+  border-radius: 6px;
+  padding: 6px;
+  object-fit: contain;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.logo span {
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+.info-btn {
+  background: #ffcb05;
+  color: #222;
+  font-weight: 600;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: background 0.2s;
+}
+
+.info-btn:hover {
+  background: #ffd740;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 540px;
+  margin: 100px 0 0 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.cta-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-left: auto;
+  margin-top: 16px;
+  max-width: 320px;
+}
+
+.cta-group .cta {
+  margin-bottom: 6px;
+}
+
+.cta-group .microcopy {
+  margin-top: 10px;
+  color: #eaeaea;
+  font-size: 0.95rem;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+  text-align: center;
+  width: 100%;
+}
+
+.hero-content h1 {
+  margin: 0 0 24px 0;
+  font-size: 2.2rem;
+  line-height: 1.2;
+}
+
+.highlight {
+  color: #ffcb05;
+  font-weight: 700;
+  text-shadow: 1px 1px 4px #111;
+}
+
+.hero-content p {
+  color: #fff;
+  font-size: 1.1rem;
+  margin-bottom: 32px;
+  text-shadow: 1px 1px 4px #111;
+}
+
+.cta {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  color: #222;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 28px 12px 18px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: background 0.2s;
+  outline: none;
+}
+
+.cta .shoe-icon {
+  margin-left: 10px;
+  font-size: 1.3em;
+  background: #ffcb05;
+  border-radius: 50%;
+  padding: 4px 8px;
+}
+
+.cta:hover {
+  background: #f2f2f2;
+}
+
+:root {
+  --accent: #77A8BB;
+  --accent-600: #5e8fa1;
+}
+
+/* Accent utilities */
+.accent { color: var(--accent); }
+
+/* Typography hierarchy */
+h1, h2, h3 { font-weight: 700; margin: 0 0 12px; }
+h1 { font-size: 2.4rem; }
+h2 { font-size: 1.6rem; color: var(--accent); }
+h3 { font-size: 1.25rem; color: #eaeaea; }
+p { line-height: 1.6; margin: 0 0 12px; }
+
+/* Lists with accent bullets */
+.structure ul { list-style: none; padding-left: 0; margin: 8px 0 0; }
+.structure ul li { position: relative; padding-left: 22px; margin: 8px 0; }
+.structure ul li::before { content: ""; position: absolute; left: 0; top: 9px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px rgba(119,168,187,0.15); }
+
+/* Accent button override */
+.info-btn { background: var(--accent); color: #fff; }
+.info-btn:hover { background: var(--accent-600); }
+
+/* Section container */
+.structure {
+  background: #0b0f14;
+  color: #dbe7ff;
+  padding: 48px 24px;
+}
+.structure .container { max-width: 900px; margin: 0 auto; }
+.structure .lead { color: #c8d7f5; }
+
+@media (max-width: 900px) {
+  .hero-content {
+    position: static;
+    right: auto;
+    top: auto;
+    transform: none;
+    margin: 60px 0 0 24px;
+    max-width: 90vw;
+    align-items: flex-start;
+  }
+  .cta-group {
+    align-items: flex-start;
+    margin-left: 0;
+    max-width: 100%;
+  }
+  header {
+    padding: 26px 18px 0 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 100vw;
+  }
+  .hero-content {
+    margin: 40px 0 0 12px;
+    max-width: 98vw;
+    align-items: flex-start;
+  }
+  .cta-group {
+    align-items: flex-start;
+    margin-left: 0;
+    max-width: 100%;
+  }
+  .logo img {
+    width: 28px;
+    height: 28px;
+  }
+  .logo span {
+    font-size: 1.1rem;
+  }
+  .info-btn {
+    padding: 7px 13px;
+    font-size: 0.96rem;
+  }
+  .cta {
+    font-size: 1rem;
+    padding: 10px 14px 10px 14px;
+  }
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
